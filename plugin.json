@@ -1,0 +1,11 @@
+{
+  "name": "toonflow-ecommerce-drama",
+  "displayName": "Toonflow 带货漫剧 SOP",
+  "version": "1.0.0",
+  "description": "End-to-end 9:16 vertical e-commerce short-drama & live-action production SOP for Toonflow using apiMart gpt-image-2 and MiniMax-H3 native Mandarin dialogue with strictly zero subtitles.",
+  "suggestedPrompts": [
+    "帮我用这款商品做真人风和 3D 皮克斯风双版本 9:16 带货短视频",
+    "先帮我针对这款产品提炼 3 个强共鸣痛点剧本切入点",
+    "按零硬字幕规范帮我生成分镜提示词并合成 -14 LUFS 成片"
+  ]
+}
